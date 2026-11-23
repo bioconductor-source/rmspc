@@ -1,7 +1,7 @@
 Package: rmspc
 Type: Package
 Title: Multiple Sample Peak Calling
-Version: 1.20.0
+Version: 1.21.0
 Authors@R: c(person("Vahid", "Jalili", role = "aut",  
                      email = "jalili.vahid@gmail.com"),  
              person("Marzia Angela", "Cremona", role = "aut",  
